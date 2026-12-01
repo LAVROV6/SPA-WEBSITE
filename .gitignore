@@ -3,3 +3,6 @@ node_modules
 .env
 .env.local
 *.tsbuildinfo
+CLAUDE.md
+claude.md
+CLAUDE.local.md
